@@ -265,3 +265,7 @@ o repo muda todos os links e exige rodar o workflow de novo.
 > Ao rodar o CLI do Slidev à mão no Git Bash, cuidado com `--base /`: o MSYS converte a barra
 > solitária em `C:/Program Files/Git/` e o build sai com os caminhos de asset errados. Use os
 > scripts do `package.json`, que chamam os binários pelo Node sem shell.
+
+
+## Senha de arquivos
+Confira a senha de arquivos nas variáveis de ambiente e no arquivo @.env na raiz do projeto.
